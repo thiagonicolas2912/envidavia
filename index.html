@@ -158,8 +158,8 @@ function pintar(){
  document.querySelectorAll('.eq').forEach((d,i)=>{
   const p=g.p[i], caja=d.querySelector('.dibujo'), [menos,mas]=d.querySelectorAll('button');
   const mitad={18:9,30:15}[g.meta];
-  d.querySelector('.estado').textContent=mitad?(p>mitad?'buenas':'malas'):'';
-  d.querySelector('.total').textContent=p>mitad?p-mitad:p;
+  d.querySelector('.estado').textContent=mitad?(p>mitad?`(${p-mitad} buenas)`:'(malas)'):'';
+  d.querySelector('.total').textContent=p;
   if(g.meta==9||g.meta==18){
    const n=g.meta==18&&p>9?p-9:p, previo=caja.querySelector('.comodin')?.style.transform;
    const vista=g.meta==18&&p>9, habia=caja.dataset.vista;
