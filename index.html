@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf8ee">
 <title>Envidavia. Anotador de truco</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta property="og:title" content="Envidavia. Anotador de truco"><meta property="og:image" content="/og.png">
@@ -15,9 +16,9 @@
 
 :root{--tinta:#1d3a9e;--lapiz:#232c4a;--rojo:#c0342b;--papel:#fbf8ee}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;overflow:hidden}
+html,body{height:100%;overflow:hidden;background-color:#fbf8ee}
 body{font-family:'Gloria Hallelujah',cursive;text-transform:uppercase;color:var(--lapiz);touch-action:manipulation;
- background:linear-gradient(90deg,transparent 52px,#d97878aa 52px 54px,transparent 54px),repeating-linear-gradient(var(--papel) 0 27px,#a9c3dd 27px 28px)}
+ background:linear-gradient(90deg,transparent 52px,#d97878aa 52px 54px,transparent 54px),repeating-linear-gradient(var(--papel) 0 27px,#a9c3dd 27px 28px);background-color:var(--papel)}
 #app{height:100%;max-width:480px;margin:auto;display:flex;flex-direction:column;padding:calc(10px + env(safe-area-inset-top)) 8px calc(8px + env(safe-area-inset-bottom)) 60px}
 .agujero{position:fixed;left:max(5px,calc(50% - 235px));width:19px;height:19px;border-radius:50%;background:#5d574e;box-shadow:inset 1px 2px 4px #000a;transform:translateY(-50%)}
 .marca{position:fixed;left:max(38px,calc(50% - 202px));top:30%;transform:translate(-50%,-50%) rotate(-96deg);color:var(--tinta);text-transform:none;text-align:center;white-space:nowrap;pointer-events:none}
